@@ -1,0 +1,25 @@
+{
+  "name": "playwright-course-jm-consultant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:saucedemo": "playwright test saucedemo3.spec.ts",
+    "report:clean": "rimraf allure-report",
+    "report:generate": "allure generate allure-results -o allure-report",
+    "report:open": "allure open allure-report",
+    "test:report": "npm run test && npm run report:clean && npm run report:generate && npm run report:open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "allure-playwright": "^3.9.0",
+    "dotenv": "^17.4.2",
+    "rimraf": "^6.1.3"
+  }
+}
